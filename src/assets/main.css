@@ -3,9 +3,38 @@
 /* Globala CSS-regler*/
 
 @theme {
-  --font-global: 'Roboto Variable', ui-sans-serif, system-ui, sans-serif;
+  /* Global font i hela applikationen */
+  --font-sans: 'Roboto Variable', ui-sans-serif, system-ui, sans-serif;
+  /* Textfärg */
+  --color-primary: #232739;
+  --color-accent: #bac860;
+  --color-mint: #cbdfd6;
+  /* Bakgrundsfärg */
+  --color-surface: #f3f9ec;
+  --color-logo: #272a39;
+  --color-error-bg: #FEE2E2;
+  --color-error-text: #991B1B;
+  /* Textstorlekar */
+  /* Mjukare skalning av textstorlekarna med clamp */
+  --text-heading-h1: clamp(1.5rem, 1.25rem + 1vw, 2rem);
+  /* 24px -> 32px */
+  --text-heading-h1--line-height: 1.2;
+  --text-size: clamp(1rem, 0.9375rem + 0.25vw, 1.125rem);
+  /* 16px -> 18px */
+  --text-size--line-height: 1.5;
+  --text-size-secondary: clamp(0.875rem, 0.8125rem + 0.25vw, 1rem);
+  /* 14px -> 16px */
+  --text-size-secondary--line-height: 1.4;
 }
 
-body {
-  font-family: var(--font-global);
+@layer base {
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-primary);
+    font-size: var(--text-size);
+  }
+
+  h1 {
+    font-size: var(--text-heading-h1);
+  }
 }

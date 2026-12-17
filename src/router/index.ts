@@ -1,29 +1,30 @@
 import { createRouter, createWebHistory } from 'vue-router'
-import loginView from '../views/loginView.vue'
-import storageView from '../views/storageView.vue'
-import notFoundView from '../views/notFoundView.vue'
+import LoginView from '../views/LoginView.vue'
+import StorageView from '../views/StorageView.vue'
+import NotFoundView from '../views/NotFoundView.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
   routes: [
     {
-      path: '/inlogg',
-      name: 'inloggning',
-      component: loginView,
+      path: '/',
+      name: 'inlogg',
+      component: LoginView,
     },
     {
-      path: '/',
+      path: '/lager',
       name: 'lager',
-      component: storageView,
+      component: StorageView,
     },
     {
       path: '/404',
       name: 'not-found',
-      component: notFoundView,
+      component: NotFoundView,
     },
     {
       path: '/:pathMatch(.*)*',
-      redirect: '/404',
+      component: NotFoundView,
+      //redirect: '/404',
     },
   ],
 })

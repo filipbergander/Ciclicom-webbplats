@@ -1,13 +1,9 @@
-<script setup lang="ts">
-import { Camera } from '@lucide/vue'
-</script>
+<script setup lang="ts"></script>
 
 <template>
-  <div>
-    <h1 class="">TestarTestar!</h1>
-  </div>
-
-  <Camera />
+  <main>
+    <RouterView />
+  </main>
 </template>
 
 <style scoped></style>

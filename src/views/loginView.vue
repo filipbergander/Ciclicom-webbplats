@@ -68,7 +68,7 @@
 </template>
 
 <script setup lang="ts">
-import AppLogo from '@/components/AppLogo.vue'
+import AppLogo from '../components/AppLogo.vue'
 import { Eye, EyeOff, LogIn } from '@lucide/vue'
 import { ref } from 'vue'
 

@@ -8,11 +8,14 @@
       --color-primary: #232739;
       --color-accent: #bac860;
       --color-mint: #cbdfd6;
+      --color-white: #ffffff;
       /* Bakgrundsfärg */
       --color-surface: #f3f9ec;
       --color-logo: #272a39;
       --color-error-bg: #FEE2E2;
       --color-text-error: #991B1B;
+      /* Border-färg */
+      --color-border: #64748B;
       /* Textstorlekar */
       /* Mjukare skalning av textstorlekarna med clamp */
       --text-heading-h1: clamp(1.5rem, 1.25rem + 1vw, 2rem);

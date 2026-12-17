@@ -3,7 +3,10 @@ import { Camera } from '@lucide/vue'
 </script>
 
 <template>
-  <h1>You did it!</h1>
+  <div>
+    <h1 class="">TestarTestar!</h1>
+  </div>
+
   <Camera />
 </template>
 

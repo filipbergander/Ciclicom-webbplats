@@ -10,7 +10,6 @@
       <AddProductBtn class="justify-center md:w-sm md:self-center lg:w-auto lg:self-auto" />
       <StorageFilter class="lg:flex-1" />
     </div>
-
     <StorageTable />
   </main>
 </template>

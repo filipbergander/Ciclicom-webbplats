@@ -6,6 +6,7 @@
       --font-sans: 'Roboto Variable', ui-sans-serif, system-ui, sans-serif;
       /* Textfärg */
       --color-primary: #232739;
+      --color-secondary: #4B5563;
       --color-accent: #bac860;
       --color-mint: #cbdfd6;
       --color-white: #ffffff;
@@ -22,6 +23,9 @@
       --text-heading-h1: clamp(1.5rem, 1.25rem + 1vw, 2rem);
       /* 24px -> 32px */
       --text-heading-h1--line-height: 1.2;
+      --text-heading-h2: clamp(1.25rem, 1.125rem + 1vw, 1.5rem);
+      /* 20px -> 24px */
+      --text-heading-h2--line-height: 1.3;
       --text-size: clamp(1rem, 0.9375rem + 0.25vw, 1.125rem);
       /* 16px -> 18px */
       --text-size--line-height: 1.5;
@@ -53,6 +57,10 @@
 
       h1 {
         font-size: var(--text-heading-h1);
+      }
+
+      h2 {
+        font-size: var(--text-heading-h2);
       }
 
       input::-ms-reveal {

@@ -8,8 +8,11 @@
       --color-primary: #232739;
       --color-secondary: #4B5563;
       --color-accent: #bac860;
+      --color-cta: #1d4ed8;
+      --color-cta-hover: #1e40af;
       --color-mint: #cbdfd6;
       --color-white: #ffffff;
+      --color-yellow: #facc15;
       /* Bakgrundsfärg */
       --color-surface: #f3f9ec;
       --color-logo: #272a39;

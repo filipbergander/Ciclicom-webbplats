@@ -11,7 +11,7 @@
 
       <!-- Navigeringslänkar (rad 2 på mobil, i mitten på desktop) -->
       <nav aria-label="Huvudmeny" class="order-3 w-full lg:order-0 lg:w-auto">
-        <ul class="flex justify-center gap-2 sm:gap-5 md:gap-10 lg:justify-start lg:gap-4">
+        <ul class="flex justify-center gap-[clamp(0.5rem,2vw,2.5rem)] lg:justify-start">
           <li>
             <RouterLink to="/" class="nav-link">
               Lager
@@ -98,8 +98,9 @@ const currentRole = ref<UserRole>('Lager')
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 0.5rem;
-  padding: 1rem;
+  gap: clamp(0.1rem, 0.8vw, 0.5rem);
+  padding: clamp(0.5rem, 1.2vw, 1rem) clamp(0rem, 1.5vw, 1.5rem);
+  font-size: clamp(1rem, 0.65rem + 0.4vw, 1.125rem);
   border: 2px solid var(--color-border);
   border-radius: 12px;
   color: var(--color-white);
@@ -142,30 +143,10 @@ const currentRole = ref<UserRole>('Lager')
 }
 
 @media (max-width: 1023px) {
-  .nav-link {
-    gap: 0.375rem;
-    padding: 0.75rem 1.5rem;
-    font-size: 0.875rem;
-  }
-
   .logout-btn {
     padding: 0.375rem;
   }
 }
-@media (max-width: 420px) {
-  .nav-link {
-    gap: 0.25rem;
-    padding: 1em 1rem;
-    font-size: 0.75rem;
-  }
-}
-
-@media (max-width: 375px) {
-  .nav-link {
-    padding: 0.75rem;
-  }
-}
-
 @media (max-width: 320px) {
   /* Navigeringslänkarnas namn med ikon i en kolumn */
   .nav-link {

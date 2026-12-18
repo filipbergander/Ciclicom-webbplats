@@ -26,6 +26,14 @@
           </li>
         </ul>
       </nav>
+      <div>
+        <button
+          class="flex items-center cursor-pointer gap-4 bg-primary text-white font-bold focus:outline-none focus:ring-2 focus:ring-white"
+        >
+          <span>Logga ut</span>
+          <LogOut class="size-5 shrink-0" aria-hidden="true" />
+        </button>
+      </div>
     </div>
   </header>
 </template>
@@ -33,11 +41,12 @@
 <script setup lang="ts">
 import { RouterLink } from 'vue-router'
 import AppLogo from '@/components/AppLogo.vue'
-import { User, Package, LayoutGrid } from '@lucide/vue'
+import { User, Package, LayoutGrid, LogOut } from '@lucide/vue'
 </script>
 
 <style scoped>
-.nav-link {
+.nav-link,
+button {
   display: flex;
   align-items: center;
   gap: 0.5rem;
@@ -61,5 +70,12 @@ import { User, Package, LayoutGrid } from '@lucide/vue'
 .nav-link:focus-visible {
   outline: 2px solid var(--color-white);
   outline-offset: 2px;
+}
+button {
+  border: none;
+}
+button:hover {
+  color: #ffffffb4;
+  text-decoration: underline;
 }
 </style>
